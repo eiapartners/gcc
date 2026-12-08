@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gheena KSA | Civil &amp; Infrastructure Contracting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #070B14;
+      --bg-secondary: #0D1322;
+      --bg-card: #11182A;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-accent: color-mix(in srgb, #0E6B7B 55%, transparent);
+      --text-primary: #F8FAFC;
+      --text-secondary: #94A3B8;
+      --text-muted: #64748B;
+      --brand-primary: #0E6B7B;
+      --brand-primary-light: #168EA3;
+      --accent-highlight: #C7A258;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, .display-font {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      letter-spacing: -0.025em;
+    }
+
+    .grid-bg {
+      background-size: 64px 64px;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(7, 11, 20, 0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+      transition: all 0.3s ease;
+    }
+
+    .nav-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      text-decoration: none;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 1.18rem;
+      color: #FFFFFF;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-sub {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      color: var(--accent-highlight);
+      text-transform: uppercase;
+      margin-top: 3px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.1rem;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: #FFFFFF;
+    }
+
+    .nav-cta {
+      padding: 0.55rem 1.25rem;
+      border: 1px solid var(--border-accent);
+      background: rgba(255, 255, 255, 0.04);
+      color: #FFFFFF !important;
+      border-radius: 2px;
+      font-size: 0.825rem !important;
+      letter-spacing: 0.03em;
+      transition: all 0.25s ease !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--brand-primary);
+      border-color: var(--brand-primary-light);
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    section {
+      padding: 7.5rem 0;
+      border-bottom: 1px solid var(--border-subtle);
+      position: relative;
+    }
+
+    .section-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent-highlight);
+      margin-bottom: 1.25rem;
+    }
+
+    .section-kicker::before {
+      content: "";
+      display: inline-block;
+      width: 24px;
+      height: 1px;
+      background-color: var(--accent-highlight);
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 3.6vw, 3rem);
+      font-weight: 600;
+      line-height: 1.15;
+      color: #FFFFFF;
+      max-width: 820px;
+      margin-bottom: 1.5rem;
+    }
+
+    .section-lead {
+      font-size: 1.125rem;
+      color: var(--text-secondary);
+      max-width: 740px;
+      font-weight: 300;
+    }
+
+    .hero {
+      min-height: 88vh;
+      display: flex;
+      align-items: center;
+      padding-top: 9rem;
+      padding-bottom: 5.5rem;
+      background: 
+        radial-gradient(circle at 82% 24%, rgba(14, 107, 123, 0.24) 0%, transparent 48%),
+        radial-gradient(circle at 18% 78%, rgba(199, 162, 88, 0.16) 0%, transparent 52%),
+        var(--bg-primary);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      max-width: 900px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.6rem, 4.8vw, 4.35rem);
+      font-weight: 600;
+      line-height: 1.08;
+      margin-bottom: 1.75rem;
+      color: #FFFFFF;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(135deg, #FFFFFF 30%, #94A3B8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-desc {
+      font-size: 1.15rem;
+      color: var(--text-secondary);
+      max-width: 680px;
+      margin-bottom: 2.5rem;
+      font-weight: 300;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--brand-primary) 0%, #090D16 140%);
+      color: #FFFFFF;
+      padding: 0.95rem 2rem;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      border: 1px solid rgba(255,255,255,0.16);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: #FFFFFF;
+      padding: 0.95rem 2rem;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      border: 1px solid var(--border-subtle);
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: rgba(255,255,255,0.3);
+      background: rgba(255,255,255,0.03);
+    }
+
+    .metrics-strip {
+      background: var(--bg-secondary);
+      padding: 3.5rem 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+    }
+
+    .metric-item {
+      border-left: 2px solid var(--brand-primary-light);
+      padding-left: 1.5rem;
+    }
+
+    .metric-num {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 600;
+      color: #FFFFFF;
+      line-height: 1.1;
+      margin-bottom: 0.4rem;
+    }
+
+    .metric-caption {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .divisions-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.75rem;
+      margin-top: 3.5rem;
+    }
+
+    .division-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      padding: 2.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.3s ease, transform 0.3s ease;
+    }
+
+    .division-card:hover {
+      border-color: var(--brand-primary-light);
+      transform: translateY(-4px);
+    }
+
+    .division-index {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent-highlight);
+      letter-spacing: 0.15em;
+      margin-bottom: 1.25rem;
+    }
+
+    .division-card h3 {
+      font-size: 1.35rem;
+      color: #FFFFFF;
+      margin-bottom: 1rem;
+      line-height: 1.3;
+    }
+
+    .division-card p {
+      font-size: 0.925rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+    }
+
+    .control-tag-list {
+      list-style: none;
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 1.25rem;
+    }
+
+    .control-tag-list li {
+      font-size: 0.82rem;
+      color: #CBD5E1;
+      padding: 0.3rem 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+    }
+
+    .control-tag-list li::before {
+      content: "▪";
+      color: var(--accent-highlight);
+      font-size: 0.85rem;
+    }
+
+    .matrix-wrapper {
+      margin-top: 4rem;
+      overflow-x: auto;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-secondary);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    th {
+      background: rgba(255, 255, 255, 0.03);
+      padding: 1.15rem 1.5rem;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent-highlight);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    td {
+      padding: 1.25rem 1.5rem;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      border-bottom: 1px solid var(--border-subtle);
+      vertical-align: top;
+    }
+
+    td:first-child {
+      color: #FFFFFF;
+      font-weight: 500;
+      width: 24%;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .support-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      margin-top: 3.5rem;
+    }
+
+    .support-box {
+      padding: 2rem;
+      border-top: 2px solid var(--brand-primary-light);
+      background: linear-gradient(180deg, rgba(17, 24, 42, 0.85) 0%, rgba(13, 19, 34, 0.4) 100%);
+      border-left: 1px solid var(--border-subtle);
+      border-right: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .support-box h3 {
+      font-size: 1.2rem;
+      color: #FFFFFF;
+      margin-bottom: 0.85rem;
+    }
+
+    .support-box p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .phases-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      margin-top: 3.5rem;
+    }
+
+    .phase-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      padding: 2rem 1.75rem;
+      position: relative;
+    }
+
+    .phase-step {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #FFFFFF;
+      background: var(--brand-primary);
+      padding: 0.25rem 0.65rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .phase-card h4 {
+      font-size: 1.1rem;
+      color: #FFFFFF;
+      margin-bottom: 0.85rem;
+    }
+
+    .phase-card p {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+
+    .fleet-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.75rem;
+      margin-top: 3.5rem;
+    }
+
+    .fleet-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .fleet-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 0.75rem;
+    }
+
+    .fleet-header h4 {
+      font-size: 1.05rem;
+      color: #FFFFFF;
+    }
+
+    .fleet-badge {
+      font-size: 0.72rem;
+      color: var(--accent-highlight);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .governance-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      margin-top: 3.5rem;
+      align-items: start;
+    }
+
+    .role-list {
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-card);
+    }
+
+    .role-item {
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .role-item:last-child {
+      border-bottom: none;
+    }
+
+    .role-title {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: #FFFFFF;
+      margin-bottom: 0.25rem;
+    }
+
+    .role-mandate {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .eshs-panel {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      padding: 2.25rem;
+    }
+
+    .iso-badges {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin: 1.25rem 0 1.75rem;
+    }
+
+    .iso-pill {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      padding: 0.4rem 0.85rem;
+      border: 1px solid var(--border-accent);
+      background: rgba(255, 255, 255, 0.04);
+      color: #FFFFFF;
+    }
+
+    footer {
+      background: #04070D;
+      padding: 4.5rem 0 3rem;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 2.5rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--border-subtle);
+      flex-wrap: wrap;
+    }
+
+    .footer-detail {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      max-width: 600px;
+      margin-top: 1rem;
+    }
+
+    .footer-bottom {
+      padding-top: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1024px) {
+      .governance-layout {
+        grid-template-columns: 1fr;
+      }
+      .divisions-grid, .support-grid, .phases-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .divisions-grid, .support-grid, .phases-grid, .fleet-grid, .metrics-grid {
+        grid-template-columns: 1fr;
+      }
+      section {
+        padding: 5rem 0;
+      }
+    }
+  </style>
+</head>
+<body class="grid-bg">
+
+  <header>
+    <div class="nav-container">
+      <a href="#top" class="brand-lockup">
+        <svg width="42" height="42" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Gheena KSA Emblem">
+          <defs>
+            <linearGradient id="ghGold" x1="15" y1="15" x2="95" y2="75" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#D4B26A"/>
+              <stop offset="100%" stop-color="#A8823B"/>
+            </linearGradient>
+            <linearGradient id="ghTeal" x1="20" y1="60" x2="105" y2="105" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#178598"/>
+              <stop offset="100%" stop-color="#094854"/>
+            </linearGradient>
+          </defs>
+          <path d="M60 12C35 12 15 32 15 57C15 62 16 66 17 70C24 55 38 47 54 51C68 54 78 46 78 35C78 24 69 17 58 17C50 17 44 21 41 27C48 25 56 28 58 34C60 40 54 44 46 42C33 39 22 46 18 56C21 34 39 18 61 18C69 18 76 22 76 28C76 32 72 34 68 33C75 38 83 37 86 30C88 24 82 12 60 12Z" fill="url(#ghGold)"/>
+          <path d="M90 22C98 31 103 43 103 56C103 81 83 102 58 102C39 102 23 90 17 73C27 60 46 57 62 66C74 73 87 67 87 55C87 46 79 40 70 43C65 45 62 49 62 53C68 50 75 53 75 59C75 64 68 67 60 63C44 54 27 58 19 70C26 86 41 96 59 96C81 96 98 78 98 56C98 44 95 32 90 22Z" fill="url(#ghTeal)"/>
+          <circle cx="67" cy="40" r="3" fill="#C7A258"/>
+          <circle cx="77" cy="38" r="2.5" fill="#C7A258"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">Gheena KSA</span>
+          <span class="brand-sub">Coastal, Marine & Utility Infrastructure</span>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#industrial">Industrial Support</a>
+        <a href="#methodology">Methodology</a>
+        <a href="#governance" class="nav-cta">ESHS &amp; Governance</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="top" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="reveal">
+          <div class="section-kicker">Kingdom of Saudi Arabia • Eastern Province</div>
+          <h1><span>Coastal, Marine &amp;</span> Strategic Water Infrastructure.</h1>
+          <p class="hero-desc">Gheena KSA delivers specialized marine civil engineering, coastal protection works, desalination intake/outfall corridors, and heavy industrial foundations under disciplined ESHS governance.</p>
+          <div class="hero-actions">
+            <a href="#capabilities" class="btn-primary">Explore Technical Scopes</a>
+            <a href="#governance" class="btn-secondary">ESHS &amp; Governance Standards</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="metrics-strip">
+    <div class="container">
+      <div class="metrics-grid reveal">
+        <div class="metric-item">
+          <div class="metric-num">460,000+</div>
+          <div class="metric-caption">Cumulative Safe Man-Hours Delivered</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-num">0.00</div>
+          <div class="metric-caption">Lost-Time Injury Frequency Rate (LTIFR)</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-num">Marine & Civil</div>
+          <div class="metric-caption">Integrated Coastal & Pipeline Execution</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-num">ISO</div>
+          <div class="metric-caption">45001:2018 & 14001:2015 Aligned IMS</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="overview">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-kicker">01 / Corporate Overview &amp; Vision</div>
+        <h2 class="section-title">Engineered coastal resilience, water transmission, and heavy civil delivery.</h2>
+        <p class="section-lead">Operating across the Kingdom of Saudi Arabia, Gheena KSA executes complex marine works, shoreline protection, desalination pipeline corridors, and industrial site development for public authorities and industrial developers.</p>
+      </div>
+
+      <div class="support-grid reveal">
+        <div class="support-box">
+          <h3>Coastal & Marine Civil Works</h3>
+          <p>Breakwaters, revetments, quay wall substructures, dredging support, and shoreline stabilization engineered for Arabian Gulf conditions.</p>
+        </div>
+        <div class="support-box">
+          <h3>Water & Desalination Corridors</h3>
+          <p>Large-diameter transmission mains, seawater intake/outfall structures, pump stations, and surge protection chambers.</p>
+        </div>
+        <div class="support-box">
+          <h3>International ESHS Safeguards</h3>
+          <p>Strict marine turbidity monitoring, coastal biodiversity protection, and zero-incident operational governance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="capabilities">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-kicker">02 / Core Engineering &amp; Contracting</div>
+        <h2 class="section-title">Multi-disciplinary civil, utility, and structural capabilities.</h2>
+        <p class="section-lead">
+          Executed under rigorous Inspection and Test Plans (ITPs), statutory codes, and international development bank safeguard frameworks.
+        </p>
+      </div>
+
+      <div class="divisions-grid reveal">
+        
+        <div class="division-card">
+          <div>
+            <div class="division-index">DIVISION 2.1</div>
+            <h3>Marine & Shoreline Protection</h3>
+            <p>Rock armor revetments, sheet-pile retaining walls, precast concrete armor units, and coastal access causeways.</p>
+          </div>
+          <ul class="control-tag-list"><li>Marine environmental & turbidity controls</li><li>Bathymetric & Sworn Land Surveyor verification</li><li>Tidal window scheduling & storm readiness</li></ul>
+        </div>
+        <div class="division-card">
+          <div>
+            <div class="division-index">DIVISION 2.2</div>
+            <h3>Water Transmission & Pump Stations</h3>
+            <p>HDPE, GRP, and carbon-steel water mains, reinforced concrete reservoirs, valve chambers, and booster stations.</p>
+          </div>
+          <ul class="control-tag-list"><li>Calibrated hydrostatic pressure testing</li><li>Controlled dechlorination & flushing protocols</li><li>Electromagnetic utility locating & shoring</li></ul>
+        </div>
+        <div class="division-card">
+          <div>
+            <div class="division-index">DIVISION 2.3</div>
+            <h3>Industrial Foundations & MEP</h3>
+            <p>Deep foundations, heavy equipment plinths, substations, and industrial electromechanical utility tie-ins.</p>
+          </div>
+          <ul class="control-tag-list"><li>High-durability sulfate-resistant concrete QA/QC</li><li>LOTO electrical & mechanical isolation</li><li>Full as-built & commissioning turnover</li></ul>
+        </div>
+      </div>
+
+      <div class="matrix-wrapper reveal">
+        <table>
+          <thead>
+            <tr>
+              <th>Construction Division</th>
+              <th>Core Technical Scope</th>
+              <th>Key Quality &amp; Field Controls</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+            <tr>
+              <td>Coastal & Marine Works</td>
+              <td>Revetments, breakwaters, sheet piling, coastal embankments, and marine outfalls.</td>
+              <td>Bathymetric profiling, armor stone grading checks, and marine silt-curtain containment.</td>
+            </tr>
+            <tr>
+              <td>Transmission Pipelines</td>
+              <td>Potable and process water mains, HDPE/GRP networks, thrust blocks, and chambers.</td>
+              <td>NDT weld/fusion inspection, trench shoring (>1.2m), and calibrated hydro-testing.</td>
+            </tr>
+            <tr>
+              <td>Earthworks & Grading</td>
+              <td>Coastal reclamation, dewatering, subgrade stabilization, and access roadways.</td>
+              <td>Continuous groundwater monitoring, nuclear density testing, and approved TMPs.</td>
+            </tr>
+            <tr>
+              <td>Industrial Buildings</td>
+              <td>Pump houses, electrical substations, control buildings, and structural steelworks.</td>
+              <td>Shop drawing approvals, protective marine coatings, and concrete cube verification.</td>
+            </tr>
+            <tr>
+              <td>MEP & Process Tie-Ins</td>
+              <td>HV/LV power distribution, instrumentation ducts, HVAC, and fire-fighting networks.</td>
+              <td>LOTO controls, loop calibration checks, and complete O&M handover packages.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="industrial">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-kicker">03 / Vertical Integration</div>
+        <h2 class="section-title">Licensed in-house industrial &amp; environmental support lines.</h2>
+        <p class="section-lead">
+          Eliminating supply-chain bottlenecks while maintaining direct custody over fabrication tolerances, equipment uptime, and environmental compliance.
+        </p>
+      </div>
+
+      <div class="support-grid reveal">
+        <div class="support-box">
+          <h3>Marine & Structural Steel Workshop</h3>
+          <p>Fabrication and marine-grade anti-corrosion coating of sheet-pile walers, pipe supports, platforms, and heavy steel assemblies.</p>
+        </div>
+        <div class="support-box">
+          <h3>Heavy Amphibious & Civil Fleet</h3>
+          <p>Preventive workshop maintenance for long-reach excavators, cranes, dewatering pumps, and heavy haulage assets.</p>
+        </div>
+        <div class="support-box">
+          <h3>Licensed Environmental Management</h3>
+          <p>Authorized waste segregation, dewatering discharge compliance, and transfer tracking to MWAN-licensed facilities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="methodology">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-kicker">04 / Delivery &amp; Fleet Readiness</div>
+        <h2 class="section-title">Phased milestone execution backed by owned plant &amp; survey assets.</h2>
+      </div>
+
+      <div class="phases-grid reveal">
+        <div class="phase-card">
+          <span class="phase-step">Phase 01</span>
+          <h4>Mobilization &amp; Survey</h4>
+          <p>Site boundary establishment, baseline photographic surveys, Sworn Land Surveyor (SLS) control networks, Permits Register tracking, and Contractor ESMP approvals.</p>
+        </div>
+        <div class="phase-card">
+          <span class="phase-step">Phase 02</span>
+          <h4>Engineering &amp; Methodologies</h4>
+          <p>Preparation of detailed construction method statements, Job Hazard Analyses (JHAs), engineered lifting plans, and activity-specific Inspection and Test Plans (ITPs).</p>
+        </div>
+        <div class="phase-card">
+          <span class="phase-step">Phase 03</span>
+          <h4>Controlled Field Execution</h4>
+          <p>Daily work-front supervision by qualified Civil Engineers and General Foremen, supported by pre-start equipment inspections, Permit-to-Work (PTW) controls, and lab verification.</p>
+        </div>
+        <div class="phase-card">
+          <span class="phase-step">Phase 04</span>
+          <h4>Testing &amp; Handover</h4>
+          <p>Hydrostatic pressure testing, electromechanical commissioning, progressive reinstatement of public corridors, as-built survey packages, and formal Engineer sign-off.</p>
+        </div>
+      </div>
+
+      <div class="fleet-grid reveal">
+        <div class="fleet-card">
+          <div class="fleet-header">
+            <h4>Earthmoving &amp; Road Plant</h4>
+            <span class="fleet-badge">Daily Pre-Use Checklists</span>
+          </div>
+          <p style="font-size:0.88rem; color:var(--text-secondary);">Hydraulic excavators, wheel loaders, motor graders, vibratory rollers, articulated haulers, and water tankers maintained under scheduled workshop servicing.</p>
+        </div>
+        <div class="fleet-card">
+          <div class="fleet-header">
+            <h4>Lifting &amp; Utility Equipment</h4>
+            <span class="fleet-badge">3rd-Party Load Certified</span>
+          </div>
+          <p style="font-size:0.88rem; color:var(--text-secondary);">Certified mobile cranes, Hi-ab crane trucks, certified rigging gear, engineered trench shoring boxes, and electromagnetic cable/pipe locators.</p>
+        </div>
+        <div class="fleet-card">
+          <div class="fleet-header">
+            <h4>Surveying &amp; Testing Gear</h4>
+            <span class="fleet-badge">Valid Calibration Certs</span>
+          </div>
+          <p style="font-size:0.88rem; color:var(--text-secondary);">GNSS RTK rovers, total stations, auto-levels, calibrated hydro-test gauges, and multi-gas detectors bump-tested prior to confined-space entry.</p>
+        </div>
+        <div class="fleet-card">
+          <div class="fleet-header">
+            <h4>Site Safety &amp; Emergency Stock</h4>
+            <span class="fleet-badge">Central HSE Inventory</span>
+          </div>
+          <p style="font-size:0.88rem; color:var(--text-secondary);">200+ full PPE sets, fire extinguishers, trauma first-aid kits, spill response kits, bunded fuel storage units, and perimeter traffic barriers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="governance">
+    <div class="container">
+      <div class="reveal">
+        <div class="section-kicker">05 / Governance &amp; ESHS Performance</div>
+        <h2 class="section-title">Credentialed technical teams and zero-harm operational discipline.</h2>
+        <p class="section-lead">
+          Every project is staffed with specialized engineering, surveying, safeguards, and compliance leads operating under explicit Stop-Work Authority.
+        </p>
+      </div>
+
+      <div class="governance-layout reveal">
+        <div class="role-list">
+          <div class="role-item">
+            <div class="role-title">Executive Management &amp; Corporate Governance</div>
+            <div class="role-mandate">Capital allocation, statutory compliance, contract authorization, and corporate ESHS policy governance.</div>
+          </div>
+          <div class="role-item">
+            <div class="role-title">Contract &amp; Project Management Office</div>
+            <div class="role-mandate">B.Sc. Civil Engineering &amp; PMP-certified leadership overseeing FIDIC/EPC contract delivery, scheduling, and site controls.</div>
+          </div>
+          <div class="role-item">
+            <div class="role-title">Field Engineering &amp; Survey Department</div>
+            <div class="role-mandate">SCE-registered Civil Engineers, General Foremen, and certified Sworn Land Surveyors (SLS) managing QA/QC, stake-out, and as-built packages.</div>
+          </div>
+          <div class="role-item">
+            <div class="role-title">HSE &amp; Environmental/Social Safeguards Unit</div>
+            <div class="role-mandate">NEBOSH IGC &amp; ISO 45001/14001 Lead Auditors supported by HSE Officers, Environmental Inspectors, and Community Liaison Officers (CLOs).</div>
+          </div>
+          <div class="role-item">
+            <div class="role-title">Corporate Compliance &amp; Document Control</div>
+            <div class="role-mandate">Anti-bribery/anti-corruption enforcement, statutory permitting, internal audits, and ISO document control procedures.</div>
+          </div>
+        </div>
+
+        <div class="eshs-panel">
+          <h3 style="color:#FFFFFF; font-size:1.3rem;">Integrated Management System (IMS)</h3>
+          <p style="font-size:0.88rem; color:var(--text-secondary); margin-top:0.5rem;">
+            Zero-tolerance policies on bribery, forced/child labor, and SEA/SH, backed by a Grievance Redress Mechanism (GRM) and universal Stop-Work Authority.
+          </p>
+          <div class="iso-badges">
+            <span class="iso-pill">ISO 45001:2018 OH&amp;S</span>
+            <span class="iso-pill">ISO 14001:2015 ENV</span>
+            <span class="iso-pill">MWAN LICENSED</span>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th>Year</th>
+                <th>Hours Worked</th>
+                <th>LTI / Fatalities</th>
+                <th>Spills</th>
+                <th>LTIFR</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2023</td>
+                <td>92,000</td>
+                <td>0 / 0</td>
+                <td>0</td>
+                <td style="color:#FFFFFF; font-weight:600;">0.00</td>
+              </tr>
+              <tr>
+                <td>2024</td>
+                <td>154,500</td>
+                <td>0 / 0</td>
+                <td>0</td>
+                <td style="color:#FFFFFF; font-weight:600;">0.00</td>
+              </tr>
+              <tr>
+                <td>2025</td>
+                <td>212,000</td>
+                <td>0 / 0</td>
+                <td>0</td>
+                <td style="color:#FFFFFF; font-weight:600;">0.00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="brand-lockup">
+            <svg width="42" height="42" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Gheena KSA Emblem">
+          <defs>
+            <linearGradient id="ghGold" x1="15" y1="15" x2="95" y2="75" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#D4B26A"/>
+              <stop offset="100%" stop-color="#A8823B"/>
+            </linearGradient>
+            <linearGradient id="ghTeal" x1="20" y1="60" x2="105" y2="105" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#178598"/>
+              <stop offset="100%" stop-color="#094854"/>
+            </linearGradient>
+          </defs>
+          <path d="M60 12C35 12 15 32 15 57C15 62 16 66 17 70C24 55 38 47 54 51C68 54 78 46 78 35C78 24 69 17 58 17C50 17 44 21 41 27C48 25 56 28 58 34C60 40 54 44 46 42C33 39 22 46 18 56C21 34 39 18 61 18C69 18 76 22 76 28C76 32 72 34 68 33C75 38 83 37 86 30C88 24 82 12 60 12Z" fill="url(#ghGold)"/>
+          <path d="M90 22C98 31 103 43 103 56C103 81 83 102 58 102C39 102 23 90 17 73C27 60 46 57 62 66C74 73 87 67 87 55C87 46 79 40 70 43C65 45 62 49 62 53C68 50 75 53 75 59C75 64 68 67 60 63C44 54 27 58 19 70C26 86 41 96 59 96C81 96 98 78 98 56C98 44 95 32 90 22Z" fill="url(#ghTeal)"/>
+          <circle cx="67" cy="40" r="3" fill="#C7A258"/>
+          <circle cx="77" cy="38" r="2.5" fill="#C7A258"/>
+        </svg>
+            <div class="brand-text">
+              <span class="brand-name">Gheena KSA</span>
+              <span class="brand-sub">Kingdom of Saudi Arabia</span>
+            </div>
+          </div>
+          <p class="footer-detail">Specialized civil, marine, and water infrastructure contractor delivering coastal protection, transmission corridors, and industrial facilities across the Kingdom of Saudi Arabia.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Gheena KSA. All Rights Reserved.</span>
+        <span>Kingdom of Saudi Arabia</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const reveals = document.querySelectorAll(".reveal");
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+          }
+        });
+      }, { threshold: 0.12 });
+
+      reveals.forEach((el) => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
